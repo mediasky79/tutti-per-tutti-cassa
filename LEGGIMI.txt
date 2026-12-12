@@ -18,3 +18,7 @@ V0.7: pagamento con banconote e monete stilizzate, contatori, sottrazione e azze
 Aggiornamento stampa: riprova visibile solo in caso di errore di invio. Ritorno alla home dopo invio o errore. Nessuna nuova vendita durante la ristampa. Immagini denaro ancora stilizzate.
 
 Versione 0.8: immagini denaro locali fornite dall’utente; logo raster ESC/POS 280 pixel; ristampa solo in caso di errore di invio. Caricare tutti i file. Verificare stampa grafica e avvio offline sul tablet.
+
+v0.9: Impostazioni: versione, controllo aggiornamenti, esportazione e ripristino backup JSON. Il backup va scaricato manualmente e conservato fuori dal browser. Il ripristino sostituisce i dati correnti. Per aggiornamenti futuri incrementare APP_VERSION, version.json e CACHE in sw.js. Non cancellare i dati del sito senza backup.
+
+Versione 0.10: ripristino stampa solo testo (protocollo v0.7), logo grafico temporaneamente disabilitato. Spegnere e riaccendere la stampante prima della prova. Nessuna modifica ai dati locali.
