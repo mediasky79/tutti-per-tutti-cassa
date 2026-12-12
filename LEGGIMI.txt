@@ -1,0 +1,8 @@
+CASSA TUTTI PER TUTTI - PWA DIMOSTRATIVA
+Pubblicazione: caricare tutti i file nella radice di un repository pubblico GitHub; in Settings > Pages selezionare Deploy from a branch, main, /root. Attendere l'indirizzo HTTPS.
+Su Android: aprire il sito in Chrome, menu > Installa app / Aggiungi a schermata Home. Aprirla almeno una volta online e verificare con modalità aereo.
+Funzioni: catalogo dimostrativo, gestione articoli (nome, prezzo, emoji), carrello, contanti, resto e salvataggio vendite in localStorage.
+LIMITI: gestione prodotti senza PIN, nessuna foto caricabile, stampa BLE sperimentale, nessun report vendite, nessuna fiscalità. I dati rimangono nel browser del dispositivo e possono essere persi cancellando i dati del sito o disinstallando l'app. Eseguire test offline prima dell'evento.
+Non aprire index.html come file locale per testare l'installazione PWA: serve HTTPS o localhost.
+
+STAMPANTE MP211: da Chrome HTTPS, Gestisci prodotti > Configura stampante / prova. Selezionare il dispositivo e controllare la carta. La connessione potrebbe richiedere nuova configurazione dopo la riapertura. Bluetooth Classic SPP non è supportato da Web Bluetooth: in quel caso serve un ponte Android nativo. Nessuna prova fisica effettuata. Riprova stampa non registra una seconda vendita, ma può produrre una seconda ricevuta.
