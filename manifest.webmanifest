@@ -3,7 +3,7 @@
   "short_name": "Tutti per Tutti",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "background_color": "#ffffff",
   "theme_color": "#1768c5",
   "icons": [
