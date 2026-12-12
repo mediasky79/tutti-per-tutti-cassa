@@ -6,3 +6,11 @@ LIMITI: gestione prodotti senza PIN, nessuna foto caricabile, stampa BLE sperime
 Non aprire index.html come file locale per testare l'installazione PWA: serve HTTPS o localhost.
 
 STAMPANTE MP211: da Chrome HTTPS, Gestisci prodotti > Configura stampante / prova. Selezionare il dispositivo e controllare la carta. La connessione potrebbe richiedere nuova configurazione dopo la riapertura. Bluetooth Classic SPP non è supportato da Web Bluetooth: in quel caso serve un ponte Android nativo. Nessuna prova fisica effettuata. Riprova stampa non registra una seconda vendita, ma può produrre una seconda ricevuta.
+
+V0.4: Impostazioni > Storico vendite. Filtro per data locale del tablet, riepilogo e dettaglio. Conserva la chiave tpt_sales delle versioni precedenti. Non cancellare i dati del sito.
+
+V0.5: Impostazioni > Dimensioni interfaccia, da 100% a 200%. Preferenza locale, nessuna cancellazione di prodotti o vendite. Verificare layout sul tablet.
+
+Versione 0.6: sfondo bianco, riquadri neutri, neve grigia e cache v6. Include zoom e storico vendite della v0.5.
+
+V0.7: pagamento con banconote e monete stilizzate, contatori, sottrazione e azzeramento. Inserimento manuale ancora disponibile; modificandolo si azzerano i contatori e si usa il valore digitato come base.
