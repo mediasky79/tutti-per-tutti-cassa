@@ -14,3 +14,7 @@ V0.5: Impostazioni > Dimensioni interfaccia, da 100% a 200%. Preferenza locale, 
 Versione 0.6: sfondo bianco, riquadri neutri, neve grigia e cache v6. Include zoom e storico vendite della v0.5.
 
 V0.7: pagamento con banconote e monete stilizzate, contatori, sottrazione e azzeramento. Inserimento manuale ancora disponibile; modificandolo si azzerano i contatori e si usa il valore digitato come base.
+
+Aggiornamento stampa: riprova visibile solo in caso di errore di invio. Ritorno alla home dopo invio o errore. Nessuna nuova vendita durante la ristampa. Immagini denaro ancora stilizzate.
+
+Versione 0.8: immagini denaro locali fornite dall’utente; logo raster ESC/POS 280 pixel; ristampa solo in caso di errore di invio. Caricare tutti i file. Verificare stampa grafica e avvio offline sul tablet.
