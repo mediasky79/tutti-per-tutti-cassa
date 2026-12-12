@@ -30,5 +30,17 @@
   {
     "name": "gallina",
     "file": "gallina.webp"
+  },
+  {
+    "name": "stella natale",
+    "file": "stella-natale.webp"
+  },
+  {
+    "name": "lapis fronte",
+    "file": "lapis-fronte.webp"
+  },
+  {
+    "name": "lapis retro",
+    "file": "lapis-retro.webp"
   }
 ]
