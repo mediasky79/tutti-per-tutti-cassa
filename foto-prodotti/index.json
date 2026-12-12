@@ -1,0 +1,34 @@
+[
+  {
+    "name": "classico",
+    "file": "classico.webp"
+  },
+  {
+    "name": "renna",
+    "file": "renna.webp"
+  },
+  {
+    "name": "lupo",
+    "file": "lupo.webp"
+  },
+  {
+    "name": "maialino",
+    "file": "maialino.webp"
+  },
+  {
+    "name": "pinocchio",
+    "file": "pinocchio.webp"
+  },
+  {
+    "name": "cinghiale",
+    "file": "cinghiale.webp"
+  },
+  {
+    "name": "mortaio",
+    "file": "mortaio.webp"
+  },
+  {
+    "name": "gallina",
+    "file": "gallina.webp"
+  }
+]
